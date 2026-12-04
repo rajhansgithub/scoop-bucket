@@ -1,3 +1,4 @@
+# Checks GitHub for new app releases and updates manifests.
 name: Excavator
 
 on:

@@ -1,3 +1,4 @@
+# Runs Scoop manifest tests.
 name: CI
 
 on:
