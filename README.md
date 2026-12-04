@@ -1,42 +1,22 @@
-# Scoop Bucket Template
+# Emulsion Labs Scoop bucket
 
-<!-- Uncomment the following line after replacing placeholders -->
-<!-- [![Tests](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/ci.yml) [![Excavator](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml/badge.svg)](https://github.com/<username>/<bucketname>/actions/workflows/excavator.yml) -->
+[![Tests](https://github.com/rajhansgithub/scoop-bucket/actions/workflows/ci.yml/badge.svg)](https://github.com/rajhansgithub/scoop-bucket/actions/workflows/ci.yml) [![Excavator](https://github.com/rajhansgithub/scoop-bucket/actions/workflows/excavator.yml/badge.svg)](https://github.com/rajhansgithub/scoop-bucket/actions/workflows/excavator.yml)
 
-Template bucket for [Scoop](https://scoop.sh), the Windows command-line installer.
+[Scoop](https://scoop.sh) bucket for free, open-source Windows apps by [Emulsion Labs](https://emulsionlabs.in).
 
-## How do I use this template?
+| App | What it is |
+|---|---|
+| [`resource-monitor`](https://github.com/rajhansgithub/Resource-Monitor) | Tiny native taskbar monitor: CPU, RAM, GPU, disk, network |
+| [`cg-artist-file-browser`](https://github.com/rajhansgithub/CG_Artist_File_Browser) | Asset browser for 3D, VFX and game artists |
 
-1. Generate your own copy of this repository with the "Use this template"
-   button.
-2. Allow all GitHub Actions:
-   - Navigate to `Settings` - `Actions` - `General` - `Actions permissions`.
-   - Select `Allow all actions and reusable workflows`.
-   - Then `Save`.
-3. Workflow permissions:
-   - Navigate to `Settings` - `Actions` - `General` - `Workflow permissions`.
-   - Ensure `Read repository contents and packages permissions` is selected.
-   - Then `Save`.
-4. Document the bucket in `README.md`.
-5. Replace the placeholder repository string in `bin/auto-pr.ps1`.
-6. Create new manifests by copying `bucket/app-name.json.template` to
-   `bucket/<app-name>.json`.
-7. Commit and push changes.
-8. If you'd like your bucket to be indexed on `https://scoop.sh`, add the
-   topic `scoop-bucket` to your repository.
-
-## How do I install these manifests?
-
-After manifests have been committed and pushed, run the following:
+## Install
 
 ```pwsh
-scoop bucket add <bucketname> https://github.com/<username>/<bucketname>
-scoop install <bucketname>/<manifestname>
+scoop bucket add emulsion https://github.com/rajhansgithub/scoop-bucket
+scoop install emulsion/resource-monitor
+scoop install emulsion/cg-artist-file-browser
 ```
 
-## How do I contribute new manifests?
+Manifests update themselves every few hours when a new GitHub release comes out.
 
-To make a new manifest contribution, please read the [Contributing
-Guide](https://github.com/ScoopInstaller/.github/blob/main/.github/CONTRIBUTING.md)
-and [App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests)
-wiki page.
+Also on winget: `winget install EmulsionLabs.ResourceMonitor` and `winget install EmulsionLabs.CGArtistFileBrowser`.
