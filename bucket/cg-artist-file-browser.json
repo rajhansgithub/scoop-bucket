@@ -1,12 +1,12 @@
 {
-    "version": "1.29.1",
+    "version": "1.29.2",
     "description": "Fast asset browser for 3D, VFX and game artists, with 3D, HDR/EXR, texture, video and audio previews.",
     "homepage": "https://github.com/rajhansgithub/CG_Artist_File_Browser",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rajhansgithub/CG_Artist_File_Browser/releases/download/v1.29.1/CG-Artist-File-Browser-v1.29.1-Portable.exe#/CGArtistFileBrowser.exe",
-            "hash": "e989cf7f24a20200aed38e3ad9a579c6fdc4e332e7a14edc680ab25a1f3bfec3"
+            "url": "https://github.com/rajhansgithub/CG_Artist_File_Browser/releases/download/v1.29.2/CG-Artist-File-Browser-v1.29.2-Portable.exe#/CGArtistFileBrowser.exe",
+            "hash": "d7ba1ae207762a9d1e6ec3dc83c5868682eda017e8d5e73c7d0f89d8f66ebce5"
         }
     },
     "bin": "CGArtistFileBrowser.exe",
