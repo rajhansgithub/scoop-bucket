@@ -1,13 +1,13 @@
 {
-    "version": "2.36.0",
+    "version": "2.39.0",
     "description": "Tiny native taskbar monitor for CPU, RAM, GPU, disk and network on Windows 10 and 11.",
     "homepage": "https://github.com/rajhansgithub/Resource-Monitor",
     "license": "MIT",
     "notes": "Right-click the widget > Settings > Start with Windows to launch it at sign-in.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/rajhansgithub/Resource-Monitor/releases/download/v2.36.0/ResourceMonitor.exe",
-            "hash": "0249f9089c8fbd7a1f68779bd084f72822a85ce648a77af16d949b2e36caad16"
+            "url": "https://github.com/rajhansgithub/Resource-Monitor/releases/download/v2.39.0/ResourceMonitor.exe",
+            "hash": "bc7862a8d0ecb46ddde53b01c0bfb8c5169d182d80392cdd3fc1a2a71b0a0179"
         }
     },
     "bin": "ResourceMonitor.exe",
